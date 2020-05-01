@@ -17,17 +17,23 @@ This page describes a prioritized backlog of new vcpkg feature work and completi
 
 ### Feature Status
 - [ ] **Improved binary caching experience - _in progress_** 
-  - Estimated to ship in May vcpkg release. 
-  - Spec will be published imminently.
+  - [x] Description:  
+  - [ ] Specification/design document (in progress)
+  - [ ] Estimated to ship in May VCPKG release. 
 - [ ] **Versioning support - _in progress_** 
-  - Estimated to ship in May or June vcpkg release. 
-  - Spec will be published imminently. 
-- [ ] **Package federation - _on backlog_** 
-  - Timeline TBD.
+  - [x] Description:  
+  - [ ] Specification/design document (in progress)
+  - [ ] Estimated to ship in June VCPKG release. 
 - [ ] **Manifest file support - _in progress_** 
-  - Estimated to ship in May vcpkg release. 
-  - Spec will be published imminently. 
+  - [x] Description:  
+  - [ ] Specification/design document (in progress)
+  - [ ] Estimated to ship in May VCPKG release. 
+- [ ] **Package federation - _on backlog_** 
+  - [x] Description:  
+  - Timeline TBD.
 - [ ] **Ship vcpkg binary in Visual Studio - _on backlog_**
+  - [x] Description:  
   - Timeline TBD. 
 - [ ] **Ship vcpkg binary in Visual Studio Code C++ extension - _spec in progress_** 
+  - [x] Description:  
   - Timeline for publishing spec TBD. 
