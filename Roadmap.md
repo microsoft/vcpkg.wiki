@@ -5,7 +5,7 @@ This page describes a prioritized backlog of new vcpkg feature work and completi
   - [x] **Description:** Vcpkg will allow you to cache library binaries to reduce installation times on other machines.
   - [ ] **Specification/design document:** _Work in progress_
   - [ ] **Release date:** May 2020 (2020.05)
-- [ ] **Versioning support* 
+- [ ] **Versioning support** 
   - [x] **Description:** Vcpkg will give you more flexibility by letting you specify the versions of libraries to install.
   - [ ] **Specification/design document**: _Work in progress_
   - [ ] **Release date:** June 2020 (2020.06)
