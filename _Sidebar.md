@@ -1,4 +1,4 @@
 ## User documentation
 
-**News**
+**Feature Planning**
 * [[Roadmap]]
