@@ -3,7 +3,7 @@ This page describes a prioritized backlog of new vcpkg feature work and completi
 ### Feature Status
 - [ ] **Improved binary caching experience** 
   - [x] **Description:** Vcpkg will allow you to cache library binaries to reduce installation times on other machines.
-  - [ ] **Specification/design document:** _Work in progress_
+  - [x] **Specification/design document:** [Link to draft PR](https://github.com/microsoft/vcpkg/pull/11204)
   - [ ] **Release date:** May 2020 (2020.05)
 - [ ] **Versioning support** 
   - [x] **Description:** Vcpkg will give you more flexibility by letting you specify the versions of libraries to install.
@@ -11,7 +11,7 @@ This page describes a prioritized backlog of new vcpkg feature work and completi
   - [ ] **Release date:** June 2020 (2020.06)
 - [ ] **Manifest file support** 
   - [x] **Description:** Vcpkg will support a manifest file that can specify all your dependencies declaratively and can be checked into source control.
-  - [ ] **Specification/design document:** _Work in progress_
+  - [x] **Specification/design document:** [Link to draft PR](https://github.com/microsoft/vcpkg/pull/11203)
   - [ ] **Release date:** May 2020 (2020.05) 
 - [ ] **Package federation** 
   - [x] **Description:** Vcpkg will allow you to easily install packages from multiple sources.
