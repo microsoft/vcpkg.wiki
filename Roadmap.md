@@ -2,29 +2,27 @@ This page describes a prioritized backlog of new vcpkg feature work and completi
 
 ### Feature Status
 - [x] **Improved binary caching experience** 
-  - [x] **Description:** Vcpkg will allow you to cache library binaries to reduce installation times on other machines.
-  - [x] **Specification/design document:** [Link to draft PR](https://github.com/microsoft/vcpkg/pull/11204)
-  - [x] **Release date:** July 2020
+  - [x] **Description:** vcpkg will allow you to cache library binaries to reduce installation times on other machines.
+  - [x] **Specification/design document:** [Link to spec](https://github.com/microsoft/vcpkg/blob/master/docs/specifications/binarycaching.md)
+  - [x] **Release date:** September 2020
 - [ ] **Versioning support** 
   - [x] **Description:** Vcpkg will give you more flexibility by letting you specify the versions of libraries to install.
   - [x] **Specification/design document**: [Link to draft PR](https://github.com/microsoft/vcpkg/pull/11758)
-  - [ ] **Release date:** ~ Sep - Oct 2020
+  - [ ] **Release date:** October 2020
 - [x] **Manifest file support** 
   - [x] **Description:** Vcpkg will support a manifest file that can specify all your dependencies declaratively and can be checked into source control.
   - [x] **Specification/design document:** [Link to spec](https://github.com/microsoft/vcpkg/blob/master/docs/specifications/manifests.md)
-  - [x] **Release date:** July 2020
+  - [x] **Release date:** September 2020
 - [ ] **Registries** 
   - [x] **Description:** Vcpkg will allow you to easily install packages from multiple sources.
-  - [ ] **Specification/design document:** _Not drafted yet_
-  - [ ] **Release date:** TBD
+  - [ ] **Specification/design document:** [Link to spec](https://github.com/microsoft/vcpkg/blob/master/docs/specifications/registries.md)
+  - [ ] **Release date:** October 2020 (Experimental initial release)
 - [ ] **Ship vcpkg binary in Visual Studio**
   - [x] **Description:** Vcpkg will be included by default with Visual Studio C++ workloads. 
-  - [ ] **Specification/design document:** _Not drafted yet_
-  - [ ] **Release date:** TBD
+  - [ ] **Release date:** 2020 end of year
 - [ ] **Ship vcpkg binary in Visual Studio Code C++ extension** 
   - [x] **Description:** Vcpkg will be included by default with Visual Studio Code C++ extension. 
-  - [ ] **Specification/design document:** _Work in progress_
-  - [ ] **Release date:** ~ Sep 2020
+  - [ ] **Release date:** October-November 2020
 
 ### More Details
 
