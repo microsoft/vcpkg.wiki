@@ -8,7 +8,7 @@ This page describes a prioritized backlog of new vcpkg feature work and completi
 - [ ] **Versioning support** 
   - [x] **Description:** Vcpkg will give you more flexibility by letting you specify the versions of libraries to install.
   - [x] **Specification/design document**: [Link to draft PR](https://github.com/microsoft/vcpkg/pull/11758)
-  - [ ] **Release date:** October 2020
+  - [ ] **Release date:** December 2020
 - [x] **Manifest file support** 
   - [x] **Description:** Vcpkg will support a manifest file that can specify all your dependencies declaratively and can be checked into source control.
   - [x] **Specification/design document:** [Link to spec](https://github.com/microsoft/vcpkg/blob/master/docs/specifications/manifests.md)
