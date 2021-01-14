@@ -15,7 +15,7 @@ This page describes a prioritized backlog of new vcpkg feature work and completi
   - [x] **Release date:** September 2020
 - [ ] **Registries** 
   - [x] **Description:** vcpkg will allow you to easily install packages from multiple sources.
-  - [ ] **Specification/design document:** [Link to spec](https://github.com/microsoft/vcpkg/blob/master/docs/specifications/registries.md)
+  - [x] **Specification/design document:** [Link to spec](https://github.com/microsoft/vcpkg/blob/master/docs/specifications/registries.md)
   - [ ] **Release date:** February 2021 (Experimental initial release)
 - [ ] **Ship vcpkg binary in Visual Studio**
   - [x] **Description:** vcpkg will be included by default with Visual Studio C++ workloads. 
