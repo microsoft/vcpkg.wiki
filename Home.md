@@ -1,3 +1,1 @@
-Welcome to the vcpkg wiki. We will use these pages to share the vcpkg product roadmap, references to documentation for both users and contributors of vcpkg, and links to technical specifications describing upcoming features.
-
-The wiki is a work in progress - stay tuned!
+Welcome to the vcpkg wiki. We will use these pages to share the vcpkg product roadmap and other topics that may be interesting to our open source community. If you have suggestions for more content to add, let us know! 
