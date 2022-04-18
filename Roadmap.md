@@ -1,8 +1,8 @@
 This page contains a prioritized backlog of upcoming vcpkg work and completion status. This will change over time as we adjust our planning and react to user feedback. Note that we cannot provide reliable timelines for these items at this time, but we are working on making our public communication process better - stay tuned! 
 
 ### Prioritized Backlog
-- [ ] **Documentation overhaul**
-  - [ ] **Description:** We have been getting lots of feedback about our documentation. There are a couple of areas where we need to brush up existing documentation, write new articles, and also make sure people find the articles relevant to their work. For the latter, we want to improve the internal search experience for our documentation. We also want vcpkg.io as the central hub for documentation, rather than duplicating between the website and GitHub. We also want to review how we describe what an official vs. a community triplet is, since there seems to be some confusion about what target platforms x architectures vcpkg can support. 
+- **Documentation overhaul**
+  - **Description:** We have been getting lots of feedback about our documentation. There are a couple of areas where we need to brush up existing documentation, write new articles, and also make sure people find the articles relevant to their work. For the latter, we want to improve the internal search experience for our documentation. We also want vcpkg.io as the central hub for documentation, rather than duplicating between the website and GitHub. We also want to review how we describe what an official vs. a community triplet is, since there seems to be some confusion about what target platforms x architectures vcpkg can support. 
   - [ ] **Status:** We are working on a plan for this experience, so we are still on the planning/design phase. 
   - [ ] **Timeline:** To be determined.
 - [ ] **vcpkg artifacts minimum viable product and Windows artifacts**
